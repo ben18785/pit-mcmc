@@ -1,0 +1,181 @@
+{
+ "data": "vk_N50_2026.json",
+ "start": "cold",
+ "T": 100,
+ "method": "diag",
+ "dim": 209,
+ "h": 0.0006811558868836029,
+ "pilot_accept": 0.5336475476517866,
+ "seq_accept": 0.82,
+ "seq_seconds": 0.0069980621337890625,
+ "converged_iter": 18,
+ "matches_sequential": false,
+ "iterations_run": 18,
+ "solve_seconds_excl_first": 1.2782495021820068,
+ "total_seconds": 4.560596942901611,
+ "backend": "cpu",
+ "history": [
+  {
+   "iter": 1,
+   "residual": 52.71291402733443,
+   "max_err": 33.33925451603682,
+   "exact_prefix": 19,
+   "decisions_differ": 75,
+   "finite": true,
+   "seconds": 0.6833350658416748
+  },
+  {
+   "iter": 2,
+   "residual": 0.7554619832059339,
+   "max_err": 1.4618101630389067,
+   "exact_prefix": 20,
+   "decisions_differ": 49,
+   "finite": true,
+   "seconds": 0.07453703880310059
+  },
+  {
+   "iter": 3,
+   "residual": 0.15953321087814476,
+   "max_err": 0.9583007613200957,
+   "exact_prefix": 21,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07082200050354004
+  },
+  {
+   "iter": 4,
+   "residual": 0.08129558121303648,
+   "max_err": 0.5408920876707268,
+   "exact_prefix": 22,
+   "decisions_differ": 1,
+   "finite": true,
+   "seconds": 0.07257914543151855
+  },
+  {
+   "iter": 5,
+   "residual": 0.11179106388709953,
+   "max_err": 0.2477797528360708,
+   "exact_prefix": 23,
+   "decisions_differ": 1,
+   "finite": true,
+   "seconds": 0.08782410621643066
+  },
+  {
+   "iter": 6,
+   "residual": 0.007096292768499102,
+   "max_err": 0.09882369641619171,
+   "exact_prefix": 25,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07929706573486328
+  },
+  {
+   "iter": 7,
+   "residual": 0.0049686175638291585,
+   "max_err": 0.03601641260259081,
+   "exact_prefix": 28,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07705116271972656
+  },
+  {
+   "iter": 8,
+   "residual": 0.00162331189730347,
+   "max_err": 0.014648716299163311,
+   "exact_prefix": 39,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07516598701477051
+  },
+  {
+   "iter": 9,
+   "residual": 0.0009284277443384337,
+   "max_err": 0.005032618701714564,
+   "exact_prefix": 44,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07859921455383301
+  },
+  {
+   "iter": 10,
+   "residual": 0.0002895448742955553,
+   "max_err": 0.0016477586957588386,
+   "exact_prefix": 50,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07126998901367188
+  },
+  {
+   "iter": 11,
+   "residual": 0.00010833121649245214,
+   "max_err": 0.00046466354751517613,
+   "exact_prefix": 54,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07450485229492188
+  },
+  {
+   "iter": 12,
+   "residual": 2.5013629898706924e-05,
+   "max_err": 9.357308942004039e-05,
+   "exact_prefix": 58,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07588386535644531
+  },
+  {
+   "iter": 13,
+   "residual": 5.453913222597251e-06,
+   "max_err": 1.6701643333894012e-05,
+   "exact_prefix": 63,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07534003257751465
+  },
+  {
+   "iter": 14,
+   "residual": 5.570350986028316e-07,
+   "max_err": 1.2916593649103802e-06,
+   "exact_prefix": 68,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07595396041870117
+  },
+  {
+   "iter": 15,
+   "residual": 1.1285888190659676e-07,
+   "max_err": 6.656855582320986e-07,
+   "exact_prefix": 73,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07027411460876465
+  },
+  {
+   "iter": 16,
+   "residual": 5.369172884073237e-08,
+   "max_err": 2.643167807958591e-07,
+   "exact_prefix": 80,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07296586036682129
+  },
+  {
+   "iter": 17,
+   "residual": 1.8703329995872764e-08,
+   "max_err": 7.621149866743337e-08,
+   "exact_prefix": 88,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.0742499828338623
+  },
+  {
+   "iter": 18,
+   "residual": 4.979782586289616e-09,
+   "max_err": 1.8273926927214745e-08,
+   "exact_prefix": 96,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.07193112373352051
+  }
+ ]
+}

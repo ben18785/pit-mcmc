@@ -1,0 +1,28 @@
+{
+ "data": "vk_N50_2027.json",
+ "start": "cold",
+ "T": 100,
+ "method": "picard",
+ "dim": 209,
+ "h": 0.001598221700304202,
+ "pilot_accept": 0.5771774925497949,
+ "seq_accept": 0.0,
+ "seq_seconds": 0.007107973098754883,
+ "converged_iter": 1,
+ "matches_sequential": true,
+ "iterations_run": 1,
+ "solve_seconds_excl_first": 0.0,
+ "total_seconds": 2.8047597408294678,
+ "backend": "cpu",
+ "history": [
+  {
+   "iter": 1,
+   "residual": 0.0,
+   "max_err": 0.0,
+   "exact_prefix": 100,
+   "decisions_differ": 0,
+   "finite": true,
+   "seconds": 0.2855339050292969
+  }
+ ]
+}
