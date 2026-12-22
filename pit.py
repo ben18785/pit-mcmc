@@ -43,6 +43,20 @@ def mala(logp, h):
     return F, F_fixed
 
 
+def ula(logp, h):
+    """Unadjusted Langevin: x' = x + h grad log p(x) + sqrt(2h) z. No accept/reject, so a smooth map (biased at
+    stationarity by O(h), which does not matter for warm-up). Same interface as mala; 'accepted' is always True."""
+    g = jax.grad(logp)
+
+    def F_fixed(x, z, acc):
+        return x + h * g(x) + jnp.sqrt(2 * h) * z
+
+    def F(x, z, logu):
+        return F_fixed(x, z, True), jnp.asarray(True)
+
+    return F, F_fixed
+
+
 def noise(key, T, dim):
     kz, ku = jax.random.split(key)
     return jax.random.normal(kz, (T, dim)), jnp.log(jax.random.uniform(ku, (T,)))

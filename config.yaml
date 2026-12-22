@@ -9,3 +9,10 @@ chain_seed: 12
 target_accept: 0.57
 newton_max_iter: 200
 tol: 1.0e-8
+
+# Round 2 (fixed 2026-12-22, before its first run): ULA warm-up from cold starts, same step sizes as round 1's pilot.
+round2:
+  datasets: [vk_N50_2027, vk_N50_2026]
+  seeds: [1, 2]
+  T: [100, 1000, 3000]
+  methods: [picard, diag, full]
