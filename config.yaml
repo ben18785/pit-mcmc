@@ -1,0 +1,11 @@
+# Frozen before the first run of each round; record changes in docs/log.md.
+datasets: [vk_N50_2027, vk_N50_2026]
+starts: [warm, cold]
+T: [100, 1000]
+methods: [picard, diag, full]
+pilot_steps: 5000
+pilot_seed: 11
+chain_seed: 12
+target_accept: 0.57
+newton_max_iter: 200
+tol: 1.0e-8
